@@ -15,7 +15,7 @@ const PRODUCTS = [
   {id:6,name:"Cheesecake de frutas",category:"Sobremesas",price:19.90,description:"Cheesecake cremoso com calda de frutas vermelhas.",tag:"Favorito",image:"https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=82"},
   {id:7,name:"Brownie com sorvete",category:"Sobremesas",price:21.00,description:"Brownie de chocolate servido com sorvete de creme.",tag:"",image:"https://images.unsplash.com/photo-1564355808539-22fda35bed7e?auto=format&fit=crop&w=900&q=82"},
   {id:8,name:"Limonada da casa",category:"Bebidas",price:9.90,description:"Limão fresco, toque de hortelã e gelo.",tag:"",image:"https://images.unsplash.com/photo-1513558161293-c869e1c6b0b5?auto=format&fit=crop&w=900&q=82"},
-  {id:9,name:"Suco natural",category:"Bebidas",price:10.90,description:"Suco preparado na hora. Consulte os sabores.",tag:"",image:"https://images.unsplash.com/photo- juice?auto=format&fit=crop&w=900&q=82"}
+  {id:9,name:"Suco natural",category:"Bebidas",price:10.90,description:"Suco preparado na hora. Consulte os sabores.",tag:"",image:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82"}
 ];
 
 const cart = new Map();
