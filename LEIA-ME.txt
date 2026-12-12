@@ -1,0 +1,9 @@
+RESTAURANTE A TRAÍRA — PROTÓTIPO DEMONSTRATIVO
+
+Arquivos: index.html, style.css, script.js.
+Abra index.html no navegador para visualizar.
+
+IMPORTANTE:
+Este projeto é apenas um protótipo de apresentação, não é o site oficial do restaurante.
+As imagens são ilustrativas. Cardápio, endereço completo, horários, telefone e avaliações devem ser confirmados pelo estabelecimento antes de publicação oficial.
+O botão de contato ainda não está conectado ao WhatsApp.
